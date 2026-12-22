@@ -32,3 +32,7 @@ pie showData
 ```
 
 ### 🛠️ Tecnologias
+
+
+
+
