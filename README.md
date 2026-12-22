@@ -1,29 +1,34 @@
-## Olá! 👋  
-### Meu nome é John Lima 💻
+## Olá! 👋
+### Meu nome é John Fideles 💻
 
-🚀 Desenvolvedor Java com foco em aplicações backend usando **Spring Boot**, **JPA** e **H2**.
+🎓 Estudante de **Engenharia de Software** me formando como **desenvolvedor front-end júnior**, construindo meu portfólio profissional com **Next.js** — trabalhando como em empresa: issues, branches, Pull Requests e code review.
 
+🚀 Hoje construo meu portfólio profissional com **Next.js**, trabalhando como em empresa: issues, branches, Pull Requests e code review.
 
-
-
-
-
-
-🔗 **Portfólio:**  
-👉 [[https://johnclecio.github.io/](https://johnclecio.github.io/)]
+🔗 **Portfólio:** https://johnclecio.github.io/
 
 ---
+
+### 📚 O que estou estudando
+
+- **Front-end:** Next.js (App Router), React, TypeScript, CSS Modules, responsivo mobile-first
+- **Fundamentos:** Python, C, Git e GitHub no fluxo profissional
+- **IA aplicada ao desenvolvimento:** ferramentas de IA no dia a dia de código
+
+---
+
+### 📊 Linguagens nos meus repositórios
+
+```mermaid
+pie showData
+    title Linguagens mais usadas
+    "CSS" : 34.6
+    "HTML" : 24.7
+    "JavaScript" : 13.7
+    "TypeScript" : 11.4
+    "Java" : 11.3
+    "C" : 2.4
+    "Python" : 0.9
+```
 
 ### 🛠️ Tecnologias
-
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![H2](https://img.shields.io/badge/H2-1E88E5?style=for-the-badge&logo=databricks&logoColor=white)
-
----
-
-### 📫 Como me encontrar
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johnmaclima/)  
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:johnclecio.21@gmail.com)
