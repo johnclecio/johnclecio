@@ -1,9 +1,9 @@
 ## Olá! 👋
 ### Meu nome é John Fideles 💻
 
-🎓 Estudante de **Engenharia de Software** me formando como **desenvolvedor front-end júnior**, construindo meu portfólio profissional com **Next.js** — trabalhando como em empresa: issues, branches, Pull Requests e code review.
+🎓 Estudante de **Engenharia de Software** me formando como **desenvolvedor front-end júnior**, 🚀 construindo meu portfólio profissional com **Next.js** — trabalhando como em empresa: issues, branches, Pull Requests e code review.
 
-🚀 Hoje construo meu portfólio profissional com **Next.js**, trabalhando como em empresa: issues, branches, Pull Requests e code review.
+
 
 🔗 **Portfólio:** https://johnclecio.github.io/
 
